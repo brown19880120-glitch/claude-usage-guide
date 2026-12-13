@@ -6,6 +6,7 @@
 
 每天更新一条靠谱、能直接照做的实质内容。选题会参考各平台上曝光高、评论区讨论热的 Claude / Claude Code 话题，但内容为原创整理，不复制他人文案，并会注明参考来源。
 
+- 2026-12-13：[Claude Code 总弹窗问权限？别急着全放开，先分这 3 类](posts/2026-12-13-claude-code-permissions.md)
 - 2026-12-13：[Claude Code 越用越“笨”？先别怪模型，检查这 3 件事](posts/2026-12-13-claude-code-context.md)
 
 ## 这个仓库是做什么的
