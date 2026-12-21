@@ -6,6 +6,9 @@
 
 每天更新一条靠谱、能直接照做的实质内容。选题会参考各平台上曝光高、评论区讨论热的 Claude / Claude Code 话题，但内容为原创整理，不复制他人文案，并会注明参考来源。
 
+- 2026-12-21：[看到 MCP 推荐就想全装上？先只接一个，跑通了再加第二个](posts/2026-12-21-claude-code-mcp-one-at-a-time.md)
+- 2026-12-20：[同一件事跟 Claude 解释到第三遍？把它做成 Skill，下次它自己照着做](posts/2026-12-20-claude-code-skills.md)
+- 2026-12-19：[摸清陌生项目别在主对话里翻几十个文件：先派子代理去查，只带回结论](posts/2026-12-19-claude-code-subagent-explore.md)
 - 2026-12-18：[一句话让 Claude Code 直接开干，改完才发现方向错了？先用 Plan Mode 拦一下](posts/2026-12-18-claude-code-plan-mode.md)
 - 2026-12-17：[Claude 说“做完了”先别信：给它一个能跑的验收，再让它交证据](posts/2026-12-17-claude-code-verify-done.md)
 - 2026-12-16：[Claude Code 改坏了别手动往回改：先用 /rewind，再靠 Git 兜底](posts/2026-12-16-claude-code-rewind-git.md)
