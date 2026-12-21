@@ -6,6 +6,9 @@
 
 每天更新一条靠谱、能直接照做的实质内容。选题会参考各平台上曝光高、评论区讨论热的 Claude / Claude Code 话题，但内容为原创整理，不复制他人文案，并会注明参考来源。
 
+- 2026-12-18：[一句话让 Claude Code 直接开干，改完才发现方向错了？先用 Plan Mode 拦一下](posts/2026-12-18-claude-code-plan-mode.md)
+- 2026-12-17：[Claude 说“做完了”先别信：给它一个能跑的验收，再让它交证据](posts/2026-12-17-claude-code-verify-done.md)
+- 2026-12-16：[Claude Code 改坏了别手动往回改：先用 /rewind，再靠 Git 兜底](posts/2026-12-16-claude-code-rewind-git.md)
 - 2026-12-15：[规则写进 CLAUDE.md 还是被忽略？别加粗了，把它搬对地方](posts/2026-12-15-claude-code-rules-hooks.md)
 - 2026-12-14：[Claude Code 额度掉得快？先查这 3 笔账，别急着升级套餐](posts/2026-12-14-claude-code-usage-limits.md)
 - 2026-12-13：[Claude Code 总弹窗问权限？别急着全放开，先分这 3 类](posts/2026-12-13-claude-code-permissions.md)
